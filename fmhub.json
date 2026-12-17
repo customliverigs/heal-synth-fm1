@@ -5,6 +5,6 @@
   "kinds": ["synth"],
   "image": "docs/home.png",
   "color": "#FFC978",
-  "cheat": "https://github.com/customliverigs/heal-synth-fm1/releases/latest/download/Heal-Synth-Quick-Start.pdf",
+  "cheat": "https://github.com/customliverigs/heal-synth-fm1/releases/download/v0.1.4/Heal-Synth-Quick-Start.pdf",
   "sounds": "own"
 }

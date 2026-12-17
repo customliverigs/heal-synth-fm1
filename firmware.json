@@ -22,7 +22,7 @@
   "description": "Build a stereo drone from 11 sine voices. Choose one of nine fixed roots, crossfade between tunings and move each voice with three LFOs. Fold LFO 3 or sync to Ableton Link over Wi-Fi. One build targets early and later FM-1 units. Start with K2, then press PLAY.",
   "source": "https://github.com/customliverigs/heal-synth-fm1",
   "site": "https://github.com/customliverigs/heal-synth-fm1",
-  "install": "https://github.com/customliverigs/heal-synth-fm1/releases/latest",
+  "install": "https://github.com/customliverigs/heal-synth-fm1/releases/tag/v0.1.4",
   "screenshot": "docs/home.png",
   "tags": [
     "synth",
