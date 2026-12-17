@@ -1,0 +1,158 @@
+# Standalone probe. No host provisioning. Synthetic credentials only.
+wifi_net Studio Paaaaaaa 6
+link_peer 137
+wait 3200
+tap GLO
+wait 300
+expect panel 1
+shot wifi.png
+tap SEL
+wait 4500
+expect wifi_found 1
+tap SEL
+turn K1 1
+turn SELECT 15 60
+tap SEL
+wait 300
+tap FX
+turn K1 -1
+tap SEL
+tap SEL
+tap SEL
+tap SEL
+tap SEL
+tap SEL
+tap SEL
+tap SAVE
+wait 13000
+expect wifi_state 5
+expect wifi_saved 1
+expect peer 1
+shot connected.png
+tap HOME
+expect panel 0
+tap SEQ
+turn K2 1
+turn K3 1
+turn K4 1
+tap HOME
+expect sync_bpm 137
+expect clock_bpm 137
+expect lfo_phase_us <1000
+expect clocked 1
+expect local 120
+link_peer play 1
+wait 3000
+expect drone 0
+tap PLAY
+tap SEQ
+turn K1 3 180
+wait 2000
+expect sync_bpm 140
+expect peer_bpm_x10 1400
+expect clock_bpm 140
+expect link_phase_us <1000
+expect lfo_phase_us <1000
+shot shared.png
+link_peer tempo 120
+wait 4500
+expect sync_bpm 120
+expect clock_bpm 120
+link_peer play 0
+wait 1200
+expect drone 1
+tap HOME
+shot linked.png
+tap LFO
+shot locked.png
+master 4096
+turn PRESET 1
+tapkey b2
+turn K1 -35 10
+spin K3 100
+tap HOME
+tap LFO
+wait 600
+expect lfo_phase_us <1000
+wav synced.wav
+wait 8000
+wavstop
+# Move modulation of the root to LFO 2 and 3 in turn.
+tapkey b2
+spin K3 -100
+tap LFO
+spin K3 100
+wait 500
+wav half.wav
+wait 4000
+wavstop
+spin K3 -100
+tap LFO
+spin K3 100
+wait 500
+wav quarter.wav
+wait 4000
+wavstop
+spin K3 -100
+tap LFO
+spin K3 100
+tap HOME
+tap LFO
+turn K2 -1
+spin K3 -100
+spin K3 74
+wait 500
+wav free120.wav
+wait 3800
+wavstop
+link_peer tempo 150
+wait 3000
+expect clock_bpm 150
+expect lfo_phase_us <1000
+wav free150.wav
+wait 3800
+wavstop
+turn K2 1
+wait 500
+wav faster.wav
+wait 6400
+wavstop
+link_peer off
+wait 12000
+expect peer 0
+expect clock_bpm 150
+expect drone 1
+link_peer 142
+wait 6000
+expect peer 1
+link_peer tempo 133
+wait 5000
+expect clock_bpm 133
+expect lfo_phase_us <1000
+expect drone 1
+tap PLAY
+wait 900
+reboot
+link_peer 136
+wait 16000
+expect wifi_state 5
+expect peer 1
+expect clocked 1
+expect drone 0
+tap GLO
+tap EDIT
+tap EDIT
+tap SAVE
+wait 1200
+expect wifi_saved 0
+tap SAVE
+wait 1500
+expect network 0
+tap HOME
+tap SEQ
+spin K1 4
+wait 600
+expect sync_bpm 124
+expect local 124
+expect clocked 0
+expect cuts 0

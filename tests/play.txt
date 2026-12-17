@@ -1,0 +1,90 @@
+wait 600
+expect blocked 0
+expect gate 0
+expect playing_hz 528
+master 4096
+turn PRESET -1
+tap HOME
+tap PLAY
+wait 400
+shot home.png
+tapkey w7
+wait 250
+expect pending 852
+expect playing_hz 528
+shot pending.png
+tap HOME
+expect pending 528
+spin SELECT 3
+wait 200
+expect pending 852
+tap SEL
+wait 120
+expect fading 1
+shot during.png
+tapkey w3
+tap SEL
+expect confirmed 852
+shot wait.png
+tap HOME
+wait 1400
+expect playing_hz 852
+tap PLAY
+wait 500
+tapkey w4
+tap SEL
+wait 120
+expect playing_hz 528
+tap PLAY
+turn K3 1
+turn K3 -1
+shot mix.png
+tapkey b6
+expect voice 6
+turn K2 -6
+turn K1 2
+expect level 44
+shot fifth.png
+tap LFO
+expect source 2
+tap HOME
+tap LFO
+shot lfo.png
+turn K2 -1
+expect synced 0
+shot free.png
+turn K2 1
+expect synced 1
+tap SEQ
+shot tempo.png
+tap ENV
+shot transition.png
+tap SAVE
+expect saved 0
+tap PLAY
+wait 900
+tap SAVE
+expect saved 1
+reboot
+wait 1000
+expect gate 0
+expect saved 1
+tapkey b6
+expect level 0
+turn PRESET -1
+tapkey b6
+expect level 44
+turn PRESET 1
+shot slot.png
+key w9 down
+wait 150
+expect gate 1
+key w15 down
+expect gate 7
+key w15 up
+expect gate 1
+key w9 up
+wait 600
+expect gate 0
+expect tail 0
+expect cuts 0

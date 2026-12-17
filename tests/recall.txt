@@ -1,0 +1,47 @@
+wait 450
+turn PRESET 1
+tapkey w7
+tap SEL
+wait 250
+expect confirmed 852
+tap SAVE
+expect saved 2
+turn PRESET -1
+tapkey w4
+tap SEL
+wait 250
+expect confirmed 528
+tap SAVE
+expect saved 3
+turn PRESET 1
+expect pending 852
+expect confirmed 528
+tap HOME
+tap SEL
+expect confirmed 528
+turn PRESET -1
+tapkey w5
+tap SEL
+wait 260
+flash_fail 1
+tap SAVE
+reboot
+wait 500
+expect confirmed 528
+expect saved 3
+midi 90 3c 64
+wait 400
+expect midi_level 100
+expect playing_hz 528
+midi 90 2a 70
+midi e0 7f 7f
+wait 100
+expect playing_hz 528
+expect midi_level 112
+midi 80 2a 00
+wait 100
+expect midi_level 100
+midi b0 7b 00
+wait 600
+expect midi_level 0
+expect tail 0

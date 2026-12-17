@@ -1,0 +1,14 @@
+diff --git a/device/wifi_own.c b/device/wifi_own.c
+index 8f5d800..ef6de2a 100644
+--- a/device/wifi_own.c
++++ b/device/wifi_own.c
+@@ -1497,6 +1497,9 @@ int plat_wifi_scan(void)
+ {
+     if (wc.st < WC_IDLE || wc_mode_off())
+         return -1;
++    /* Explicit panel rescan in manual mode starts with a fresh table. */
++    if (wn_st.mode == WN_MODE_MAN && wc.st == WC_IDLE)
++        wn_scan_clear(&wc_tab);
+     wc.scan_once = 1;
+     return 0;
+ }

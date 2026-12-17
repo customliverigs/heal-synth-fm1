@@ -1,0 +1,55 @@
+wait 600
+expect fold 0
+expect transition 60
+tap ENV
+expect page_id 4
+spin K1 50
+spin K2 -50
+spin K4 50
+expect transition 60
+expect fold 0
+spin K3 -12
+expect transition 48
+tap HOME
+tap LFO
+tap LFO
+tap LFO
+expect source 3
+expect page_id 3
+spin ALGO 37
+wait 60
+expect focus 4
+expect fold 37
+expect transition 48
+expect depth 20
+shot fold.png
+spin K4 10
+expect depth 30
+expect fold 37
+spin ALGO 100
+expect fold 100
+spin ALGO -100
+expect fold 0
+spin ALGO 37
+tap LFO
+expect source 1
+expect focus -1
+spin ALGO 1
+expect page_id 4
+expect transition 49
+expect fold 37
+tap SAVE
+reboot
+wait 450
+expect transition_ms 1200
+expect fold 0
+turn PRESET -1
+expect transition 49
+expect fold 37
+key w15 down
+wait 20
+expect tail 1
+key w15 up
+wait 20
+expect tail 0
+expect cuts 0

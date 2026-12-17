@@ -1,0 +1,111 @@
+wait 600
+master 4096
+wait 200
+expect master_gain 0
+expect confirmed 528
+expect assigned 0
+expect gate 0
+expect transition_ms 1200
+expect fold 0
+shot init.png
+tapkey b0
+expect level 0
+expect pan 50
+tapkey b1
+expect level 0
+expect pan 50
+tapkey b2
+expect level 0
+expect pan 50
+tapkey b3
+expect level 0
+expect pan 50
+tapkey b4
+expect level 0
+expect pan 50
+tapkey b5
+expect level 0
+expect pan 50
+tapkey b6
+expect level 0
+expect pan 50
+tapkey b7
+expect level 0
+expect pan 50
+tapkey b8
+expect level 0
+expect pan 50
+tapkey b9
+expect level 0
+expect pan 50
+tapkey b10
+expect level 0
+expect pan 50
+expect source 1
+expect lfo_enabled 0
+expect synced 0
+expect depth 20
+expect rate_uhz 112468
+tap LFO
+expect source 2
+expect lfo_enabled 0
+expect synced 0
+expect depth 20
+expect rate_uhz 257650
+tap LFO
+expect source 3
+expect lfo_enabled 0
+expect synced 0
+expect depth 20
+expect rate_uhz 590242
+tap LFO
+tap HOME
+tap PLAY
+wait 300
+wav init-silent.wav
+wait 300
+wavstop
+tapkey b2
+spin K1 55
+turn K3 1
+expect vol_send 100
+tap HOME
+tap LFO
+turn K1 1
+turn K2 1
+expect depth 20
+expect synced 1
+wait 500
+wav init-full.wav
+wait 6100
+wavstop
+tap ENV
+spin K3 -100
+expect transition_ms 0
+tapkey w7
+tap SEL
+wait 50
+expect playing_hz 852
+expect fading 0
+spin ALGO 100
+expect transition_ms 30000
+tap PLAY
+wait 300
+turn PRESET -1
+expect partial 0
+expect assigned 3
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+turn PRESET 1
+expect partial 0
+expect cuts 0

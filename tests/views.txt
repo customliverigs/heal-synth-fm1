@@ -1,0 +1,94 @@
+wait 700
+tapkey w0
+shot grounding.png
+tapkey w1
+shot restoration.png
+tapkey w2
+shot release.png
+tapkey w3
+shot change.png
+tapkey w5
+shot connection.png
+tapkey w6
+shot clarity.png
+tapkey w8
+shot oneness.png
+tap HOME
+tap LFO
+turn K2 -1
+spin K3 -100
+wait 100
+shot min.png
+spin K3 100
+wait 100
+shot max.png
+tap HOME
+turn PRESET -1
+tapkey b0
+expect voice 10
+wait 60
+leds
+shot deepsub.png
+tapkey b1
+expect voice 1
+wait 60
+leds
+shot sub.png
+tapkey b2
+expect voice 2
+wait 60
+leds
+tapkey b3
+expect voice 3
+wait 60
+leds
+shot second.png
+tapkey b4
+expect voice 4
+wait 60
+leds
+tapkey b5
+expect voice 5
+wait 60
+leds
+tapkey b6
+expect voice 6
+wait 60
+leds
+tapkey b7
+expect voice 11
+wait 60
+leds
+shot sixth.png
+tapkey b8
+expect voice 7
+wait 60
+leds
+tapkey b9
+expect voice 8
+wait 60
+leds
+tapkey b10
+expect voice 9
+wait 60
+leds
+tapkey w8
+tap SEL
+wait 120
+tapkey b10
+expect voice_tenths 38520
+shot highest.png
+tap ENV
+spin K1 100
+spin K2 100
+spin K3 100
+spin K4 100
+wait 100
+shot maxtransition.png
+expect transition 100
+expect fold 0
+spin ALGO -100
+wait 100
+expect transition 0
+shot mintransition.png
+expect cuts 0

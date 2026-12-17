@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "id": "heal-synth-fm1",
+  "name": "Heal Synth",
+  "author": "Custom Live Rigs",
+  "license": "GPL-3.0-only",
+  "tagline": "Eleven-voice stereo drone synth for the M-VAVE FM-1",
+  "hardware": {
+    "models": [
+      "FM-1"
+    ],
+    "flash": [
+      "856014",
+      "B36014"
+    ],
+    "features": [
+      "bluetooth-midi",
+      "wifi",
+      "screen-reader"
+    ]
+  },
+  "description": "Build a stereo drone from 11 sine voices. Choose one of nine fixed roots, crossfade between tunings and move each voice with three LFOs. Fold LFO 3 or sync to Ableton Link over Wi-Fi. One build targets early and later FM-1 units. Start with K2, then press PLAY.",
+  "source": "https://github.com/customliverigs/heal-synth-fm1",
+  "site": "https://github.com/customliverigs/heal-synth-fm1",
+  "install": "https://github.com/customliverigs/heal-synth-fm1/releases/latest",
+  "screenshot": "docs/home.png",
+  "tags": [
+    "synth",
+    "ambient",
+    "midi"
+  ],
+  "credits": "Custom Live Rigs. Built on fm1-base and felucca-bsp."
+}

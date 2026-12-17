@@ -1,0 +1,11 @@
+wait 500
+expect blocked 1
+expect network_protected 1
+tap SAVE
+expect saved 0
+tap GLO
+tap SAVE
+wait 600
+tap HOME
+expect network_protected 1
+expect saved 0

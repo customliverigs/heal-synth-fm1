@@ -1,0 +1,12 @@
+Heal Synth for M-VAVE FM-1
+Copyright (C) 2026 Custom Live Rigs
+SPDX-License-Identifier: GPL-3.0-only
+
+The application is distributed under the GNU General Public License version 3 only.
+License text is in LICENSE. This firmware incorporates fm1-base and felucca-bsp.
+The upstream notices, copyright holders and terms are in notices/, with the
+corresponding source revisions and setup procedure in BUILD.md. The Wi-Fi rescan
+change in tools/rescan.patch is an MPL-2.0 modification by Custom Live Rigs.
+Source for the open Bluetooth, Wi-Fi and Link implementations is included in the
+pinned platform source. The SDK packaging files come from JieLi Technology's
+AC79 AIoT SDK, Apache-2.0. The demo audio was synthesized with Heal Synth.

@@ -1,0 +1,15 @@
+name = "HEAL"
+id_prefix = "FM-1_52894"
+usb_manufacturer = "Custom Live Rigs"
+usb_product = "Heal Synth FM-1"
+licence = "GPL-3.0-only"
+author = "Custom Live Rigs"
+tagline = "Heal Synth"
+usb_audio_in = false
+usb_audio_out = false
+font_trim = true
+ble = true
+ble_stack = "own"
+wifi = true
+wifi_stack = "own"
+link = true

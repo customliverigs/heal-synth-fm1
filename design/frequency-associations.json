@@ -1,0 +1,77 @@
+{
+  "source": "Short theme names and plain descriptions adapted from the original Heal root themes",
+  "frequencies": [
+    {
+      "hz": 174,
+      "lines": [
+        "Comfort",
+        "& security"
+      ],
+      "name": "Grounding"
+    },
+    {
+      "hz": 285,
+      "lines": [
+        "Rest",
+        "& renewal"
+      ],
+      "name": "Restoration"
+    },
+    {
+      "hz": 396,
+      "lines": [
+        "Letting go of fear",
+        "& guilt"
+      ],
+      "name": "Release"
+    },
+    {
+      "hz": 417,
+      "lines": [
+        "Changing emotional",
+        "patterns"
+      ],
+      "name": "Change"
+    },
+    {
+      "hz": 528,
+      "lines": [
+        "Love",
+        "& well-being"
+      ],
+      "name": "Love"
+    },
+    {
+      "hz": 639,
+      "lines": [
+        "Connection",
+        "& relationships"
+      ],
+      "name": "Connection"
+    },
+    {
+      "hz": 741,
+      "lines": [
+        "Clarity",
+        "& self-expression"
+      ],
+      "name": "Clarity"
+    },
+    {
+      "hz": 852,
+      "lines": [
+        "Awakening",
+        "intuition"
+      ],
+      "name": "Intuition"
+    },
+    {
+      "hz": 963,
+      "lines": [
+        "Oneness",
+        "& enlightenment"
+      ],
+      "name": "Oneness"
+    }
+  ]
+}

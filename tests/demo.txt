@@ -1,0 +1,19 @@
+master 4096
+wait 500
+turn PRESET -1
+tap HOME
+wav Heal-FM1.wav
+tap PLAY
+wait 2900
+tapkey w7
+wait 1050
+tap SEL
+wait 3100
+tapkey w4
+tap SEL
+wait 2900
+tap PLAY
+wait 650
+wavstop
+expect playing_hz 528
+expect tail 0
